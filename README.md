@@ -1,3 +1,5 @@
+
+
 # PE Toy
 
 ## 程序目录
@@ -5,7 +7,7 @@
 | 名称            | 用途              |
 |----------------|-------------------|
 | common.h       | 一些工具函数        |
-| main.cpp       | main函数           |
+| main.cpp       | main函数，打包输出为 `<filename>.new.exe` |
 | packer.{h,cpp} | 处理加壳的主要代码   |
 | shell.h        | 外壳的数据接口的定义  |
 | shell.asm      | 外壳的代码(MASM汇编) |
